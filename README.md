@@ -19,16 +19,6 @@ A aplicação foi desenvolvida em **Python**, com interface gráfica feita em **
 
 ---
 
-## Estrutura do Projeto
-
-AUTOMACAO-FOLHA-PAGAMENTO/
-│── gui.py # Interface gráfica e geração de PDF
-│── main_code.py # Funções de cálculo (INSS, IRRF, horas extras)
-│── logotipo-empresa.png # Logotipo utilizado nos relatórios
-│── .gitignore # Arquivos ignorados no versionamento
-
-Obs: Arquivos de exemplo contendo dados pessoais foram **ignorados** do versionamento por questões de privacidade.
-
 ## Pré-requisitos
 
 - **Python 3.10+**
@@ -45,3 +35,6 @@ git clone https://github.com/janiscollinsn/folha-pagamento.git
 cd folha-pagamento
 
 python gui.py
+
+## Observação
+ Arquivos de exemplo contendo dados pessoais foram **ignorados** do versionamento por questões de privacidade.
