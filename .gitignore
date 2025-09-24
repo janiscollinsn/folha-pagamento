@@ -1,0 +1,5 @@
+holerite_joão.pdf
+holerite_Juliana.pdf
+*.pdf
+__pycache__/
+*.pyc
